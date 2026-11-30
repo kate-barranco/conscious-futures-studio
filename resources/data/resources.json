@@ -33606,5 +33606,31 @@
     ],
     "type_display": "Academic Paper",
     "confidence": "high"
+  },
+  {
+    "id": "CFT-1218",
+    "title": "On Future Blindness | FARSIGHT",
+    "url": "https://farsight.cifs.dk/on-future-blindness/",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking"
+    ],
+    "type_normalized": "Article",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-11-30)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Daria Krivonos writes in FARSIGHT, the magazine of the Copenhagen Institute for Futures Studies, about our aversion to imagining undesirable futures: the mental shortcuts and cognitive biases that shield us from uncomfortable possibilities, and how we might get better at considering unsettling outcomes before they arrive.",
+    "tags": [
+      "Futures Thinking",
+      "Foresight Methodology"
+    ],
+    "type_display": "Article",
+    "confidence": "medium"
   }
 ]
