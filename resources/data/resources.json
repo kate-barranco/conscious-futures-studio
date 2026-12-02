@@ -33632,5 +33632,63 @@
     ],
     "type_display": "Article",
     "confidence": "medium"
+  },
+  {
+    "id": "CFT-1219",
+    "title": "The State of Changemaker Wellbeing Study: Full Report | The Wellbeing Project",
+    "url": "https://wellbeing-project.org/wp-content/uploads/2026/12/SOW-Report.pdf",
+    "primary_category": "Organizational Wellbeing & Embodied Leadership",
+    "categories": [
+      "Organizational Wellbeing & Embodied Leadership",
+      "Global Mental Health Research"
+    ],
+    "type_normalized": "Report",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-02)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "The full report of a global study of changemaker wellbeing by The Wellbeing Project, Humin and the Center for Healthy Minds at the University of Wisconsin: a survey of 11,400+ changemakers in 145 countries across 40+ sectors and 12 languages, supported by two literature reviews on distress, interventions and their effects.",
+    "tags": [
+      "Organizational Wellbeing",
+      "Mental Health",
+      "Leadership",
+      "Philanthropy & Funding"
+    ],
+    "type_display": "Report",
+    "confidence": "medium"
+  },
+  {
+    "id": "CFT-1220",
+    "title": "The State of Changemaker Wellbeing Study: Executive Summary | The Wellbeing Project",
+    "url": "https://wellbeing-project.org/wp-content/uploads/2026/12/SOW-Executive-Summary-.pdf",
+    "primary_category": "Organizational Wellbeing & Embodied Leadership",
+    "categories": [
+      "Organizational Wellbeing & Embodied Leadership",
+      "Global Mental Health Research"
+    ],
+    "type_normalized": "Report",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-02)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A one-page summary (December 2026) of a survey of 11,400+ changemakers in 145 countries: 34% have anxiety, depression and/or burnout symptoms warranting clinical intervention, and 17% are burnt out. It argues the problem is addressable through wellbeing activities and belonging, manageable workloads, mental health support and flexible, longer-term funding.",
+    "tags": [
+      "Organizational Wellbeing",
+      "Mental Health",
+      "Leadership",
+      "Philanthropy & Funding"
+    ],
+    "type_display": "Report",
+    "confidence": "high"
   }
 ]
