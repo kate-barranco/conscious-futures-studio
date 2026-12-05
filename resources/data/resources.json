@@ -33690,5 +33690,150 @@
     ],
     "type_display": "Report",
     "confidence": "high"
+  },
+  {
+    "id": "CFT-1221",
+    "title": "Rising Narratives for Radical Futures | Radical Communicators Network & The Rising Majority",
+    "url": "https://risingnarratives.com/",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization"
+    ],
+    "type_normalized": "Resource Hub",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-04)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A joint project of the Radical Communicators Network and The Rising Majority on talking across difference for a multiracial democracy. It offers a digital magazine, a text-only version and the Digital Democracy Institute of the Americas' full research report on Spanish-language narratives.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Democracy",
+      "Racial Equity"
+    ],
+    "type_display": "Resource Hub",
+    "confidence": "medium"
+  },
+  {
+    "id": "CFT-1222",
+    "title": "2025-2026 Analysis of Spanish-Language Narratives in the United States | DDIA & RadComms",
+    "url": "https://drive.google.com/file/d/1XrLVd7lFneainK4P1ww0ghEK3osCIoVX/view",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization",
+      "Social Media, Attention Economy & Youth MH"
+    ],
+    "type_normalized": "Report",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-04)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A 75-page report from the Digital Democracy Institute of the Americas, produced with the RadComms Network, on how U.S. Spanish-language discourse treated abolition, climate change, regenerative economy and radical democracy in 2025 and early 2026, drawing on high-engagement social media posts and public WhatsApp groups.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Democracy",
+      "Polarization",
+      "Social Media & Attention Economy"
+    ],
+    "type_display": "Report",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1223",
+    "title": "A 2050 Vision for the World We Want | The Rising Majority",
+    "url": "https://www.2050vision.org/",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking",
+      "Government, Democracy & Polarization",
+      "Racial Equity, Reproductive Justice & Gender"
+    ],
+    "type_normalized": "Other",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-04)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "The Rising Majority's movement-built vision of the world it is working toward by 2050, with commitments to a regenerative economy, climate justice, radical democracy, abolition, a global community beyond borders and a new culture rooted in care and solidarity.",
+    "tags": [
+      "Collective Imagination",
+      "Futures Thinking",
+      "Democracy",
+      "Climate Justice"
+    ],
+    "type_display": "Other",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1224",
+    "title": "Seeking Systems Change? Bet on People | SSIR",
+    "url": "https://ssir.org/articles/entry/systems-change-bet-on-people",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking",
+      "Theories of Change & Impact Mapping"
+    ],
+    "type_normalized": "Article",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-04)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Wendy Kopp argues in Stanford Social Innovation Review (December 2026) that technical fixes alone do not change entrenched systems. Drawing on education in India and Mississippi, she makes the case for long-term investment in people, relationships and collective leadership that can keep improving outcomes.",
+    "tags": [
+      "Systems Change",
+      "Leadership",
+      "Philanthropy & Funding",
+      "Theory of Change"
+    ],
+    "type_display": "Article",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1225",
+    "title": "Radical Imagination as a Tool for Belonging | Othering & Belonging Institute",
+    "url": "https://www.youtube.com/watch?v=7g2xS5XDXMA",
+    "primary_category": "Imagination, Play & Creativity",
+    "categories": [
+      "Imagination, Play & Creativity",
+      "Relationality, Connection & Community Health"
+    ],
+    "type_normalized": "Video/Talk",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-04)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A webinar in which Jose Richard Aviles, Arts and Cultural Strategy Lead at UC Berkeley's Othering & Belonging Institute, shares the team's work using Radical Imagination as a participatory research tool that invites people to imagine a world where everyone belongs, and how to join the next phases.",
+    "tags": [
+      "Collective Imagination",
+      "Art & Healing",
+      "Racial Equity"
+    ],
+    "type_display": "Video/Talk",
+    "confidence": "high"
   }
 ]
