@@ -33949,5 +33949,62 @@
     ],
     "type_display": "Book",
     "confidence": "high"
+  },
+  {
+    "id": "CFT-1230",
+    "title": "Filling in the Blanks: Contesting What “the System Is Rigged” Means | FrameWorks Institute",
+    "url": "https://www.frameworksinstitute.org/resources/filling-in-the-blanks-contesting-what-the-system-is-rigged-means/",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization"
+    ],
+    "type_normalized": "Report",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2025",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-10)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "FrameWorks Institute report by Andrew Volmert and Clara Blustein Lindholm (January 2025) on the widespread American belief that the system is rigged. It argues progressives can shape what that phrase means, using framing to lead people toward productive critiques of power and policy solutions rather than fixating on individual villains.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Democracy",
+      "Polarization",
+      "Systems Change"
+    ],
+    "type_display": "Report",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1231",
+    "title": "How to Talk about Rigged Systems: A Quick-Start Guide | FrameWorks Institute",
+    "url": "https://www.frameworksinstitute.org/resources/how-to-talk-about-rigged-systems-a-quick-start-guide/",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization"
+    ],
+    "type_normalized": "Tool/Framework",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2025",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-10)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A short FrameWorks Institute guide (January 2025) with three framing moves for talking about rigged systems: appeal to values that center collective power, explain how the system is rigged and not just who is rigging it, and match the scale of the solution to the scale of the problem.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Democracy",
+      "Framework"
+    ],
+    "type_display": "Tool/Framework",
+    "confidence": "high"
   }
 ]
