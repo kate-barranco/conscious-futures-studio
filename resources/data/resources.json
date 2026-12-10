@@ -33835,5 +33835,119 @@
     ],
     "type_display": "Video/Talk",
     "confidence": "high"
+  },
+  {
+    "id": "CFT-1226",
+    "title": "Civic Media Cookbook | News Futures",
+    "url": "https://www.newsfutures.org/library/civic-media-cookbook",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization",
+      "Relationality, Connection & Community Health"
+    ],
+    "type_normalized": "Tool/Framework",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-09)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A cookbook by Jihii Jolly, Jennifer Brandel and the News Futures working group that breaks civic media into practical 'recipes' (ingredients, techniques, variations) so more people can understand it and make it themselves. Free PDF download, with a print-on-demand copy available.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Civic Life",
+      "Democracy",
+      "Facilitation Tool"
+    ],
+    "type_display": "Tool/Framework",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1227",
+    "title": "Civic Media Cookbook: Worksheets (PDF) | News Futures",
+    "url": "https://static1.squarespace.com/static/66abc45490d9196086b11838/t/69efd7f35a17f40eb8c3240d/1777326069648/2026-04-27_CivicMediaCookbook_Worksheets.pdf",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Relationality, Connection & Community Health"
+    ],
+    "type_normalized": "Tool/Framework",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-09)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "The standalone worksheets from the News Futures Civic Media Cookbook, for putting its approach into practice, including listening to a community, mapping its assets and planning a civic media project.",
+    "tags": [
+      "Facilitation Tool",
+      "Civic Life",
+      "Storytelling & Narrative"
+    ],
+    "type_display": "Tool/Framework",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1228",
+    "title": "Bringing the Civic Media Cookbook into Classrooms and Newsrooms | News Futures",
+    "url": "https://docs.google.com/document/d/1izOEjMVe1AAkfClMEVNs2xFlrkbCuuj8/edit",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization"
+    ],
+    "type_normalized": "Tool/Framework",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-09)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A guide from Jihii Jolly and Jennifer Brandel on using the Civic Media Cookbook as a hands-on toolkit, with suggestions for journalism educators and working newsrooms on which parts to use for courses, assignments, listening audits and project planning.",
+    "tags": [
+      "Facilitation Tool",
+      "Civic Life",
+      "Storytelling & Narrative"
+    ],
+    "type_display": "Tool/Framework",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1229",
+    "title": "You're Not Powerless: The Crisis of Agency and How We Reclaim It Together | Rachel Cohen Booth",
+    "url": "https://rachelcohenbooth.com/book/",
+    "primary_category": "Hope & Empowerment",
+    "categories": [
+      "Hope & Empowerment",
+      "Government, Democracy & Polarization"
+    ],
+    "type_normalized": "Book",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2027",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-09)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A forthcoming book (April 13, 2027) by journalist Rachel Cohen Booth on the widespread belief that today's problems are too big to confront. Through reporting and analysis, it rejects both bootstrap fantasies and fatalism and makes the case that people have the power to change the world together.",
+    "tags": [
+      "Hope & Empowerment",
+      "Civic Life",
+      "Democracy"
+    ],
+    "type_display": "Book",
+    "confidence": "high"
   }
 ]
