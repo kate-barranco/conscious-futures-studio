@@ -34006,5 +34006,33 @@
     ],
     "type_display": "Tool/Framework",
     "confidence": "high"
+  },
+  {
+    "id": "CFT-1232",
+    "title": "Now What? Mindsets and Framing in a New Political Context | FrameWorks Institute",
+    "url": "https://www.frameworksinstitute.org/events/culture-mindsets-and-democracy-briefing/",
+    "primary_category": "Government, Democracy & Polarization",
+    "categories": [
+      "Government, Democracy & Polarization",
+      "Storytelling for Social Change"
+    ],
+    "type_normalized": "Video/Talk",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A recorded FrameWorks Institute webinar (December 10, 2026) in the Culture, Mindsets, and Democracy series. Drew Volmert and Clara Blustein Lindholm share what advocates and movement leaders need to know heading into 2027, including how people think about affordability and data centers and how to use a rigged-system narrative in this context.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Democracy",
+      "Polarization"
+    ],
+    "type_display": "Video/Talk",
+    "confidence": "high"
   }
 ]
