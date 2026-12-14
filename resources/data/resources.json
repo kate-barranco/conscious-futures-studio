@@ -34034,5 +34034,201 @@
     ],
     "type_display": "Video/Talk",
     "confidence": "high"
+  },
+  {
+    "id": "CFT-1233",
+    "title": "AI Can Make Art. So What? | VISIBLE Magazine",
+    "url": "https://visiblemagazine.com/ai-can-make-art-so-what/",
+    "primary_category": "Imagination, Play & Creativity",
+    "categories": [
+      "Imagination, Play & Creativity",
+      "Tech, AI & Social Change",
+      "Art & Healing"
+    ],
+    "type_normalized": "Article",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Julie Tinker, a principal at the youth mental health nonprofit Hopelab, argues that AI's ability to produce art quickly misses the point of creating: the struggle, flow and meaning-making of the process, which supports wellbeing. The essay suggests ways educators, organizations and employers can protect and fund creative experience.",
+    "tags": [
+      "AI & Technology",
+      "Art & Healing",
+      "Youth Wellbeing",
+      "Mental Health"
+    ],
+    "type_display": "Article",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1234",
+    "title": "What Is The Polycrisis? Are We In One? | The Golden Hour",
+    "url": "https://thegoldenhour.substack.com/p/so-what-is-the-polycrisis",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking",
+      "Hope & Empowerment"
+    ],
+    "type_normalized": "Article",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Anya Kamenetz explains the idea of a polycrisis, from Edgar Morin's use of the term to today's entangled climate, technology and interconnection risks, and argues that it is a helpful, even optimistic, frame: a crisis implies a turning point that multisolving can address. Part of the post is for paid subscribers.",
+    "tags": [
+      "Systems Change",
+      "Hope & Empowerment",
+      "Resilience"
+    ],
+    "type_display": "Article",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1235",
+    "title": "How To Get Over The End Of The World | The Golden Hour",
+    "url": "https://thegoldenhour.substack.com/p/thinking-about-the-end-of-the-world",
+    "primary_category": "Hope & Empowerment",
+    "categories": [
+      "Hope & Empowerment",
+      "Climate Justice & Eco-Anxiety"
+    ],
+    "type_normalized": "Article",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Anya Kamenetz works through the growing 'collapse aware' conversation and why they are trying to let go of collapse as a frame for climate, democratic, technological and demographic crises.",
+    "tags": [
+      "Climate Anxiety",
+      "Hope & Empowerment",
+      "Resilience"
+    ],
+    "type_display": "Article",
+    "confidence": "medium"
+  },
+  {
+    "id": "CFT-1236",
+    "title": "Polycrisis.org | Cascade Institute",
+    "url": "https://polycrisis.org/",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking"
+    ],
+    "type_normalized": "Resource Hub",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "A resource hub for the emerging community studying the 'polycrisis', in which multiple global crises worsen one another. It gathers research and resources on how to better understand and address intersecting crises; operated by the Cascade Institute, a Canadian think tank.",
+    "tags": [
+      "Systems Change",
+      "Academic Research",
+      "Framework"
+    ],
+    "type_display": "Resource Hub",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1237",
+    "title": "The Problem with Problem Solving | Senge & de Oliveira Andreotti, Living Fieldbook Project",
+    "url": "https://livingfieldbook.substack.com/p/the-problem-with-problem-solving-8d6",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking",
+      "Spiritual Ecology & Ecological Belonging"
+    ],
+    "type_normalized": "Article",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Peter Senge and Vanessa de Oliveira Andreotti examine why the crises of our time cannot simply be 'fixed', questioning the problem-solving habits of modern thinking and proposing 'outgrowing' as a counterpoint: less a destination than a composting of what has run its course.",
+    "tags": [
+      "Systems Change",
+      "Decolonial Thinking",
+      "Ecological Belonging"
+    ],
+    "type_display": "Article",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1238",
+    "title": "Multisolving Institute",
+    "url": "https://www.multisolving.org/",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking",
+      "Climate Justice & Eco-Anxiety"
+    ],
+    "type_normalized": "Resource Hub",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "The Multisolving Institute helps people overcome barriers to multisolving: working across sectors so that one policy or investment addresses several problems at once. It offers research, tools, trainings, case studies and stories.",
+    "tags": [
+      "Systems Change",
+      "Climate Justice",
+      "Facilitation Tool"
+    ],
+    "type_display": "Resource Hub",
+    "confidence": "high"
+  },
+  {
+    "id": "CFT-1239",
+    "title": "Homeland Earth: A Manifesto for the New Millennium | Edgar Morin & Anne Brigitte Kern",
+    "url": "http://openlibrary.org/books/OL373442M/Homeland_earth",
+    "primary_category": "Systems Change, Design & Futures Thinking",
+    "categories": [
+      "Systems Change, Design & Futures Thinking"
+    ],
+    "type_normalized": "Book",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "1999",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-14)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Edgar Morin and Anne Brigitte Kern's manifesto (Hampton Press, 1999) on humanity's shared planetary fate, which popularized the term 'polycrisis' in its current sense. It describes entangled, mutually reinforcing ecological, technological and political crises and argues for complex, connected thinking.",
+    "tags": [
+      "Systems Change",
+      "Futures Thinking",
+      "Framework"
+    ],
+    "type_display": "Book",
+    "confidence": "medium"
   }
 ]
