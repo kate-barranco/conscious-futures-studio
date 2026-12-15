@@ -34230,5 +34230,33 @@
     ],
     "type_display": "Book",
     "confidence": "medium"
+  },
+  {
+    "id": "CFT-1240",
+    "title": "The Research | The Disco Think Tank",
+    "url": "https://jointhedisco.com/the-research",
+    "primary_category": "Spiritual Ecology & Ecological Belonging",
+    "categories": [
+      "Spiritual Ecology & Ecological Belonging",
+      "Systems Change, Design & Futures Thinking"
+    ],
+    "type_normalized": "Study/Research",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-15)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "The research program of The Disco Think Tank, an experiment in communal knowledge production on how spirituality and ways of knowing are shifting in culture. Reports are built in the open with its community; Report 01, 'The New Person', is due in 2027 and explores people who trust both science and intuition and mix practices from everywhere.",
+    "tags": [
+      "Spiritual Ecology",
+      "Identity & Culture",
+      "Collective Imagination"
+    ],
+    "type_display": "Study/Research",
+    "confidence": "medium"
   }
 ]
