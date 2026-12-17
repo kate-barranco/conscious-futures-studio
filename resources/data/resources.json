@@ -34258,5 +34258,33 @@
     ],
     "type_display": "Study/Research",
     "confidence": "medium"
+  },
+  {
+    "id": "CFT-1241",
+    "title": "Values-Distinct Audiences | Narrative Observatory",
+    "url": "https://narrativeobservatory.org/audiences",
+    "primary_category": "Storytelling for Social Change",
+    "categories": [
+      "Storytelling for Social Change",
+      "Government, Democracy & Polarization"
+    ],
+    "type_normalized": "Resource Hub",
+    "type_raw_variants": [],
+    "note": "",
+    "extra_tag_text": "",
+    "hub": "",
+    "year": "2026",
+    "source_sheets": [
+      "Hand-added (Kate request, 2026-12-17)"
+    ],
+    "merged_from_count": 1,
+    "blurb": "Harmony Labs' Narrative Observatory presents four values-distinct U.S. audiences (People Power, Tough Cookies, Don't Tread on Me and If You Say So), built on Shalom Schwartz's theory of basic human values and on survey and opt-in media panel data for 300,000+ people across TV, streaming, desktop and mobile, to show how each group reasons and consumes media.",
+    "tags": [
+      "Storytelling & Narrative",
+      "Polarization",
+      "Framework"
+    ],
+    "type_display": "Resource Hub",
+    "confidence": "high"
   }
 ]
